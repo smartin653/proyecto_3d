@@ -2,73 +2,282 @@ export default {
 
   title: "",
 
-  poster: "https://assets.esrutayerma.com/posters/Flyer%20general.jpeg",
+  poster: "https://assets.esrutayerma.com/posters/Tour%202027.jpeg",
 
   dates: [
-    
-    {
-      date: "Wed 04/11/2026",
-      city: "Berlin",
-      country: "Germany",
-      venue: "Metropol",
-      titleBtn: "Boletos",
-      tickets: "https://www.eventim.de/artist/ed-maverick/ed-maverick-4176844/"
-    },
-
-    {
-      date: "Fri 06/11/2026",
-      city: "Paris",
-      country: "France",
-      venue: "Alhambra",
-      titleBtn: "Boletos",
-      tickets: "https://www.livenation.fr/ed-maverick-tickets-adp1600864"
-    },
-
-    {
-      date: "Tue 10/11/2026",
-      city: "Milan",
-      country: "Italy",
-      venue: "Santeria Toscana 31",
-      titleBtn: "Boletos",
-      tickets: "https://www.ticketone.it/artist/ed-maverick/?affiliate=VIC"
-    },
-
-    {
-      date: "Fri 13/11/2026",
-      city: "London",
-      country: "UK",
-      venue: "Islington Assembly Hall",
-      titleBtn: "Boletos",
-      tickets: "https://link.dice.fm/D565c09cac4a"
-    },
-
-    {
-      date: "Sun 15/11/2026",
-      city: "Madrid",
-      country: "Spain",
-      venue: "Sala La Riviera",
-      titleBtn: "Boletos",
-      tickets: "https://tickets.oneboxtds.com/unitedlive/select/2904473?hl=es-ES"
-    },
-
-    {
-      date: "Tue 17/11/2026",
-      city: "Barcelona",
-      country: "Spain",
-      venue: "Sala Razzmatazz",
-      titleBtn: "Boletos",
-      tickets: "https://tickets.oneboxtds.com/unitedlive/select/2904460?hl=es-ES"
-    },
-
-    {
-      date: "Sat 05/12/2026",
-      city: "Hermosillo",
-      country: "México",
-      venue: "Festival Humano",
-      titleBtn: "Boletos",
-      tickets: "https://www.passline.com/eventos/festival-humano-26"
-    }
-
-  ]
+  {
+    date: "Sat 06/02/2027",
+    city: "Oaxaca",
+    country: "México",
+    venue: "Auditorio Guelaguetza",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Thu 11/02/2027",
+    city: "Querétaro",
+    country: "México",
+    venue: "Auditorio Josefa Ortiz",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sat 13/02/2027",
+    city: "Pachuca",
+    country: "México",
+    venue: "Auditorio Explanada",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Thu 18/02/2027",
+    city: "Puebla",
+    country: "México",
+    venue: "Auditorio GNP",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sat 20/02/2027",
+    city: "Tijuana",
+    country: "México",
+    venue: "Audiorama El Trompo",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Thu 25/02/2027",
+    city: "CD Juárez",
+    country: "México",
+    venue: "Gimnasio Municipal Josué Neri Santos",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sat 27/02/2027",
+    city: "Chihuahua",
+    country: "México",
+    venue: "Corner Sport",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Thu 04/03/2027",
+    city: "San Luis Potosí",
+    country: "México",
+    venue: "Parque Tangamanga",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Thu 11/03/2027",
+    city: "León",
+    country: "México",
+    venue: "El Domo",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sun 14/03/2027",
+    city: "CDMX",
+    country: "México",
+    venue: "Vive Latino",
+    titleBtn: "Boletos",
+    tickets: "https://www.ticketmaster.com.mx/vive-latino-boletos/artist/1209767"
+  },
+  {
+    date: "Fri 19/03/2027",
+    city: "Mérida",
+    country: "México",
+    venue: "Auditorio Coca Cola La Isla",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sat 27/03/2027",
+    city: "Monterrey",
+    country: "México",
+    venue: "Pa'l Norte",
+    titleBtn: "Boletos",
+    tickets: "https://www.tecatepalnorte.com/boletos"
+  },
+  {
+    date: "Sun 28/03/2027",
+    city: "Monterrey",
+    country: "México",
+    venue: "Pa'l Norte",
+    titleBtn: "Boletos",
+    tickets: "https://www.tecatepalnorte.com/boletos"
+  },
+  {
+    date: "Fri 16/04/2027",
+    city: "El Salvador",
+    country: "El Salvador",
+    venue: "Be Sport",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sun 18/04/2027",
+    city: "Guatemala",
+    country: "Guatemala",
+    venue: "Concha Acústica",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Thu 22/04/2027",
+    city: "Quito",
+    country: "Ecuador",
+    venue: "Coliseo Rumiñahui",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sat 24/04/2027",
+    city: "Bogotá",
+    country: "Colombia",
+    venue: "Vive Claro Music Hall",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Wed 28/04/2027",
+    city: "Lima",
+    country: "Perú",
+    venue: "Anfiteatro de la Parque Exposición",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Fri 30/04/2027",
+    city: "Santiago",
+    country: "Chile",
+    venue: "Teatro Coliseo",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sun 02/05/2027",
+    city: "Buenos Aires",
+    country: "Argentina",
+    venue: "C Art Media",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Tue 12/10/2027",
+    city: "Denver",
+    country: "USA",
+    venue: "Stampede",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Thu 14/10/2027",
+    city: "Sacramento",
+    country: "USA",
+    venue: "Channel 24",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Fri 15/10/2027",
+    city: "Oakland",
+    country: "USA",
+    venue: "Fox Theater",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sun 17/10/2027",
+    city: "Los Angeles",
+    country: "USA",
+    venue: "Greek Theater",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Tue 19/10/2027",
+    city: "San Diego",
+    country: "USA",
+    venue: "The Sound",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  
+  {
+    date: "Sat 23/10/2027",
+    city: "Austin",
+    country: "USA",
+    venue: "ACL Live",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sun 24/10/2027",
+    city: "McAllen",
+    country: "USA",
+    venue: "McAllen Convention Center",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Wed 27/10/2027",
+    city: "San Antonio",
+    country: "USA",
+    venue: "Aztec Theater",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Fri 29/10/2027",
+    city: "Houston",
+    country: "USA",
+    venue: "713 Music Hall",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Sat 30/10/2027",
+    city: "Dallas",
+    country: "USA",
+    venue: "The Pavilion at Toyota Music Factory",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Tue 02/11/2027",
+    city: "Chicago",
+    country: "USA",
+    venue: "Salt Shed Indoors",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Thu 04/11/2027",
+    city: "Brooklyn",
+    country: "USA",
+    venue: "Brooklyn Paramount",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Fri 05/11/2027",
+    city: "Washington",
+    country: "USA",
+    venue: "9:30 Club",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
+  {
+    date: "Tue 09/11/2027",
+    city: "Atlanta",
+    country: "USA",
+    venue: "The Eastern",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  }
+]
 
 };

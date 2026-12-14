@@ -97,7 +97,9 @@ export default class TourPage extends Page {
 
       button.textContent = show.titleBtn;
 
-      if (show.tickets) {
+      const ticketsAvailable = show.tickets && show.tickets !== "#";
+
+      if (ticketsAvailable) {
         button.href = show.tickets;
 
         button.target = "_blank";
@@ -107,6 +109,10 @@ export default class TourPage extends Page {
         button.classList.add("tour-ticket-disabled");
 
         button.removeAttribute("href");
+
+        button.setAttribute("aria-disabled", "true");
+
+        button.tabIndex = -1;
       }
 
       //---------------------------------

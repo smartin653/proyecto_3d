@@ -125,7 +125,7 @@ export default {
     },
     title: "SAERY tour",
     actionLabel: "Boletos",
-    url: "https://esrutayerma.com/tour",
+    url: "/tour",
     animation: "poster_move",
     
   },

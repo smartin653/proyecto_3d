@@ -18,7 +18,7 @@ export default class IntroOverlay {
         </h1>
 
         <p class="intro-description">
-          Las 6 en el reloj revelan la ruta. Regresa al estudio HEUBD todos los días.
+          
         </p>
 
         <button id="enter-btn" disabled>CARGANDO...</button>
