@@ -205,6 +205,14 @@ export default {
     titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
     tickets: "#"
   },
+  {
+    date: "Tue 21/10/2027",
+    city: "El Paso",
+    country: "USA",
+    venue: "Abraham Chavez Theatre",
+    titleBtn: "PREVENTA FANS MARTES 15 DIC - 10AM",
+    tickets: "#"
+  },
   
   {
     date: "Sat 23/10/2027",
