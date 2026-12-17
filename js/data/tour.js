@@ -10,7 +10,7 @@ export default {
     city: "Oaxaca",
     country: "México",
     venue: "Auditorio Guelaguetza",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.eticket.mx/masinformacion.aspx?idevento=36464"
   },
   {
@@ -18,7 +18,7 @@ export default {
     city: "Querétaro",
     country: "México",
     venue: "Auditorio Josefa Ortiz",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.eticket.mx/masinformacion.aspx?idevento=36533"
   },
   {
@@ -26,7 +26,7 @@ export default {
     city: "Pachuca",
     country: "México",
     venue: "Auditorio Explanada",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://arema.mx/e/21567"
   },
   {
@@ -34,7 +34,7 @@ export default {
     city: "Puebla",
     country: "México",
     venue: "Auditorio GNP",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.eticket.mx/masinformacion.aspx?idevento=36353"
   },
   {
@@ -42,7 +42,7 @@ export default {
     city: "Tijuana",
     country: "México",
     venue: "Audiorama El Trompo",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.eticket.mx/masinformacion.aspx?idevento=36349"
   },
   {
@@ -50,7 +50,7 @@ export default {
     city: "CD Juárez",
     country: "México",
     venue: "Gimnasio Municipal Josué Neri Santos",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://ventas.donboleton.com/eventperformances.asp?evt=3882"
   },
   {
@@ -58,7 +58,7 @@ export default {
     city: "Chihuahua",
     country: "México",
     venue: "Corner Sport",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://ventas.donboleton.com/eventperformances.asp?evt=3852"
   },
   {
@@ -66,7 +66,7 @@ export default {
     city: "San Luis Potosí",
     country: "México",
     venue: "Parque Tangamanga",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.eticket.mx/masinformacion.aspx?idevento=36350"
   },
   {
@@ -74,7 +74,7 @@ export default {
     city: "León",
     country: "México",
     venue: "El Domo",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.eticket.mx/masinformacion.aspx?idevento=36348"
   },
   {
@@ -90,7 +90,7 @@ export default {
     city: "Mérida",
     country: "México",
     venue: "Auditorio Coca Cola La Isla",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://arema.mx/e/21950"
   },
   {
@@ -114,7 +114,7 @@ export default {
     city: "El Salvador",
     country: "El Salvador",
     venue: "Be Sport",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.billetix.co/events/edmaverick"
   },
   {
@@ -122,7 +122,7 @@ export default {
     city: "Guatemala",
     country: "Guatemala",
     venue: "Concha Acústica",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.eticket.gt/masinformacion.aspx?idevento=8837"
   },
   {
@@ -130,7 +130,7 @@ export default {
     city: "Quito",
     country: "Ecuador",
     venue: "Coliseo Rumiñahui",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketshow.com.ec/evento/ED-MAVERICK-QUITO-2027"
   },
   {
@@ -138,7 +138,7 @@ export default {
     city: "Bogotá",
     country: "Colombia",
     venue: "Vive Claro Music Hall",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.co/event/ed-maverick-saery-tour"
   },
   {
@@ -146,7 +146,7 @@ export default {
     city: "Lima",
     country: "Perú",
     venue: "Anfiteatro de la Parque Exposición",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.joinnus.com/events/concerts/lima-ed-maverick-en-lima-81149/canje"
   },
   {
@@ -154,7 +154,7 @@ export default {
     city: "Santiago",
     country: "Chile",
     venue: "Teatro Coliseo",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://gos.red/edmaverick_scl"
   },
   {
@@ -162,7 +162,7 @@ export default {
     city: "Buenos Aires",
     country: "Argentina",
     venue: "C Art Media",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.passline.com/eventos/ed-marevick-c-art-media"
   },
   {
@@ -170,7 +170,7 @@ export default {
     city: "Denver",
     country: "USA",
     venue: "Stampede",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketweb.com/event/ed-maverick-saery-tour-stampede-tickets/15108543?pl=stampede"
   },
   {
@@ -178,7 +178,7 @@ export default {
     city: "Sacramento",
     country: "USA",
     venue: "Channel 24",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/1C006588A6E49984?camefrom=CFC_ANOTHERPLANET_artist&brand=anotherplanet"
   },
   {
@@ -186,7 +186,7 @@ export default {
     city: "Oakland",
     country: "USA",
     venue: "Fox Theater",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/1C0065892B4AA293?camefrom=CFC_ANOTHERPLANET_artist&brand=anotherplanet"
   },
   {
@@ -194,7 +194,7 @@ export default {
     city: "Los Angeles",
     country: "USA",
     venue: "Greek Theater",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.axs.com/events/1736967/ed-maverick-tickets"
   },
   {
@@ -202,7 +202,7 @@ export default {
     city: "San Diego",
     country: "USA",
     venue: "The Sound",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/0A00658AC14FC422"
   },
   {
@@ -210,7 +210,7 @@ export default {
     city: "El Paso",
     country: "USA",
     venue: "Abraham Chavez Theatre",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/0C00658BAB307B39"
   },
   {
@@ -218,7 +218,7 @@ export default {
     city: "Austin",
     country: "USA",
     venue: "ACL Live",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.axs.com/events/1737222/ed-maverick-tickets?skin=acllive"
   },
   {
@@ -226,7 +226,7 @@ export default {
     city: "McAllen",
     country: "USA",
     venue: "McAllen Convention Center",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/3A00658B8EB85538"
   },
   {
@@ -234,7 +234,7 @@ export default {
     city: "San Antonio",
     country: "USA",
     venue: "Aztec Theater",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/3A00658A7D3D3B2D"
   },
   {
@@ -242,7 +242,7 @@ export default {
     city: "Houston",
     country: "USA",
     venue: "713 Music Hall",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/3A006589A09B92AA"
   },
   {
@@ -250,7 +250,7 @@ export default {
     city: "Dallas",
     country: "USA",
     venue: "The Pavilion at Toyota Music Factory",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/0C00658BB3D787A7"
   },
   {
@@ -258,7 +258,7 @@ export default {
     city: "Chicago",
     country: "USA",
     venue: "Salt Shed Indoors",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/0400658AC4BB5BAF"
   },
   {
@@ -266,7 +266,7 @@ export default {
     city: "Brooklyn",
     country: "USA",
     venue: "Brooklyn Paramount",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/0000658BC4A12811"
   },
   {
@@ -274,7 +274,7 @@ export default {
     city: "Washington",
     country: "USA",
     venue: "9:30 Club",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.ticketmaster.com/event/150065880803BA73"
   },
   {
@@ -282,7 +282,7 @@ export default {
     city: "Atlanta",
     country: "USA",
     venue: "The Eastern",
-    titleBtn: "PREVENTA BANCARIA",
+    titleBtn: "BOLETOS",
     tickets: "https://www.axs.com/events/1734311/ed-maverick-saery-tour-tickets"
   }
 ]
